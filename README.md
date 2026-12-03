@@ -181,8 +181,8 @@ The same idea for everyday use: [Poly Duo](https://github.com/vadimchernets/poly
 
 ## Related work by the author
 
-- V. Chernets, *Agreement Is Not Independent Evidence: Auditable Multi-Model Synthesis Without an API*, preprint, SSRN 7390698, 2026. [polyhelper.ai/research/agreement-not-evidence](https://polyhelper.ai/research/agreement-not-evidence/), [doi:10.5281/zenodo.22821595](https://doi.org/10.5281/zenodo.22821595).
-- V. Chernets, *Agreement Inversion Is Not a Mid-Tier Property: Precision of Agreed LLM Answers Follows Pair Accuracy*, preprint, SSRN 7682960, 2026. [polyhelper.ai/research/agreement-inversion](https://polyhelper.ai/research/agreement-inversion/), [doi:10.5281/zenodo.24090580](https://doi.org/10.5281/zenodo.24090580).
+- V. Chernets, *Agreement Is Not Independent Evidence: Auditable Multi-Model Synthesis Without an API*, preprint, SSRN 7390698, 2026. [polyhelper.ai/research/agreement-not-evidence](https://polyhelper.ai/research/agreement-not-evidence/), [github.com/vadimchernets/papers/tree/main/agreement-not-evidence](https://github.com/vadimchernets/papers/tree/main/agreement-not-evidence).
+- V. Chernets, *Agreement Inversion Is Not a Mid-Tier Property: Precision of Agreed LLM Answers Follows Pair Accuracy*, preprint, SSRN 7682960, 2026. [polyhelper.ai/research/agreement-inversion](https://polyhelper.ai/research/agreement-inversion/), [github.com/vadimchernets/papers/tree/main/agreement-inversion](https://github.com/vadimchernets/papers/tree/main/agreement-inversion).
 
 If you use this tool, please cite the repository (see [`CITATION.cff`](CITATION.cff)) and LoCoMo:
 
